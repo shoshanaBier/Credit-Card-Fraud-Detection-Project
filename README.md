@@ -167,12 +167,19 @@ Environment settings (GCP project, dataset names, location) are defined in `work
 
 ## 📁 Repository Structure
 definitions/
+
 ├── sources/ # declarations of raw source tables
+
 ├── staging/ # cleaned 1:1 staging models
+
 ├── intermediate/ # joins + derived analytical dimensions
+
 ├── marts/ # rpt_* and agg_* tables consumed by Looker Studio
+
 └── assertions/ # data quality tests (uniqueness, non-null, value ranges)
+
 includes/ # reusable JS constants and SQL helpers
+
 workflow_settings.yaml
 
 
@@ -191,9 +198,5 @@ Failing assertions stop the downstream run, preventing corrupted data from reach
 ---
 
 ## 🔭 Future Work
-
-- Daily scheduled Dataform release + workflow configuration
-- Model drift alerting (notify when Recall drops below threshold)
-- Feature-level analysis to explain *why* specific FN cases were missed
-- Feedback loop: write fraud-desk review outcomes back into the warehouse as new labels
+- add AI layer
 ````
