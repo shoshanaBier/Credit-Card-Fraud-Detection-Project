@@ -133,17 +133,17 @@ A low F1 never tells you *which* side broke — always read Precision and Recall
 ---
 
 ## 🚀 Getting Started
-bash
-1. Clone the repository
+
+**1. Clone the repository**
 git clone <repository-url>
 cd <repository-folder>
-2. Install Dataform CLI (if running locally)
+**2. Install Dataform CLI (if running locally**)
 npm i -g @dataform/cli
-3. Configure credentials for BigQuery
+**3. Configure credentials for BigQuery**
 dataform init-creds bigquery
-4. Validate the project compiles and the dependency graph is valid
+**4. Validate the project compiles and the dependency graph is valid**
 dataform compile
-5. Run the full pipeline
+**5. Run the full pipeline**
 dataform run
 Run a single model and everything downstream of it
 dataform run --actions rpt_transactions_scored --include-dependents
