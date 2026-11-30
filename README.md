@@ -5,7 +5,7 @@
 End-to-end analytics pipeline for credit-card fraud detection, built with **Dataform on BigQuery** and visualized in **Looker Studio**.
 The project transforms raw transaction and ML-prediction data into business-ready marts, and surfaces them through a two-page dashboard: one for the **fraud operations team**, and one for **ML model monitoring**.
 
-## Link to dashboard ─► https://datastudio.google.com/s/sbhuH9s8AKo
+### Link to dashboard ─► https://datastudio.google.com/s/rVbpFJgPcU8
 ---
 
 ## 📌 Project Overview
