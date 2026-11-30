@@ -1,4 +1,4 @@
-`markdown
+
 # 💳 Credit Card Fraud Detection — Analytics & Monitoring Platform
 
 End-to-end analytics pipeline for credit-card fraud detection, built with **Dataform on BigQuery** and visualized in **Looker Studio**.
