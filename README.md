@@ -81,7 +81,7 @@ Model predictions ─┘
 | Section | Visualization | What it answers |
 |---|---|---|
 | Controls | Date range + category / state / risk level drop-downs (report-level) | "Show me only my slice of the business" |
-| KPI row | 6 scorecards with period-over-period comparison | Volume, confirmed frauds, fraud rate, exposure ($), prevented loss ($), open alerts |
+| KPI row | 6 scorecards with period-over-period comparison | Volume, confirmed frauds, fraud rate, exposure, prevented loss, open alerts |
 | Fraud Over Time | Time-series combo + trendline | Is fraud increasing? More cases, or more expensive cases? |
 | Hour × Weekday | Pivot heatmap | When exactly should the review desk be reinforced? |
 | Top 15 Risky Merchants | Table with bars + conditional formatting | Which merchants require investigation or blocking? |
