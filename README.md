@@ -136,9 +136,9 @@ A low F1 never tells you *which* side broke — always read Precision and Recall
 
 **1. Clone the repository**
 
-git clone <repository-url>
+git clone  <repository-url>
 
-cd <repository-folder>
+cd  <repository-folder>
 
 **2. Install Dataform CLI (if running locally**)
 
