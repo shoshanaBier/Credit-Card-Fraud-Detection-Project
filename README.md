@@ -38,7 +38,9 @@ This project closes that gap by delivering:
 
 ## 🧱 Data Architecture
 Raw transactions ─┐
+
 ├─► staging ─► intermediate ─► marts ─► Looker Studio
+
 Model predictions ─┘
 
 ### Layers
