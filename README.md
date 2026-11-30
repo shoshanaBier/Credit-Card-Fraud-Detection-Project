@@ -40,7 +40,6 @@ This project closes that gap by delivering:
 Raw transactions ─┐
 ├─► staging ─► intermediate ─► marts ─► Looker Studio
 Model predictions ─┘
-python
 
 ### Layers
 
@@ -110,7 +109,7 @@ All visuals on this page apply a saved filter — **`Holdout Only` (`is_eval_set
 ---
 
 ## 📐 Key Metric Definitions
-sql
+
 -- Fraud Rate %
 SUM(is_fraud) / COUNT(trans_num)
 -- Recall (Detection Rate) — of all real frauds, how many were caught
@@ -143,7 +142,7 @@ dataform compile
 dataform run
 Run a single model and everything downstream of it
 dataform run --actions rpt_transactions_scored --include-dependents
-javascript
+
 
 Environment settings (GCP project, dataset names, location) are defined in `workflow_settings.yaml` / `dataform.json`.
 
@@ -158,7 +157,7 @@ definitions/
 └── assertions/ # data quality tests (uniqueness, non-null, value ranges)
 includes/ # reusable JS constants and SQL helpers
 workflow_settings.yaml
-python
+
 
 ---
 
