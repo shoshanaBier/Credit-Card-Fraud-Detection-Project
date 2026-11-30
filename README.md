@@ -112,19 +112,20 @@ All visuals on this page apply a saved filter — **`Holdout Only` (`is_eval_set
 
 ## 📐 Key Metric Definitions
 
--- Fraud Rate %
-
+**Fraud Rate %**
 SUM(is_fraud) / COUNT(trans_num)
 
--- Recall (Detection Rate) — of all real frauds, how many were caught
-
+**Recall (Detection Rate)**— of all real frauds, how many were caught
 TP / (TP + FN)
--- Precision — of all alerts raised, how many were real
+
+**Precision**— of all alerts raised, how many were real
 TP / (TP + FP)
--- F1 Score — harmonic mean of Precision and Recall
+
+**F1 Score**— harmonic mean of Precision and Recall
 2 * TP / NULLIF(2 * TP + FP + FN, 0)
--- Money Saved → amount of transactions correctly flagged (TP)
--- Money Missed → amount of frauds the model failed to flag (FN)
+
+**Money Saved** → amount of transactions correctly flagged (TP)
+**Money Missed** → amount of frauds the model failed to flag (FN)
 
 **F1 interpretation in this domain:** `0.70–0.85` = good · `0.60–0.70` = acceptable · `< 0.60` = requires intervention.
 A low F1 never tells you *which* side broke — always read Precision and Recall alongside it.
